@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+* {
+    user-select: none;
+    -webkit-user-select: none; /* Safari */
+    -ms-user-select: none; /* IE 10+ */
+}
+
+img {
+    -webkit-user-drag: none; /* Evita arrastrar imágenes en WebKit (iOS/Android) */
+}
+
+:root {
+    --color-primary: #00bf00;
+}
